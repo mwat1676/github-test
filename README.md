@@ -1,3 +1,3 @@
-## GitHub-Test
+# GitHub-Test
 
-# GitHub Test Repo
+## GitHub Test Repo
